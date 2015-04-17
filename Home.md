@@ -7,3 +7,4 @@
 ![https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.007.jpg](https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.007.jpg)
 ![https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.008.jpg](https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.008.jpg)
 ![https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.009.jpg](https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.009.jpg)
+![https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.010.jpg](https://raw.githubusercontent.com/devnulling/sdr-class/master/slides/SDR_Class.010.jpg)
